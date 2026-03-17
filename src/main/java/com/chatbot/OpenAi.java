@@ -51,3 +51,5 @@ public class OpenAi {
         }
     }
 }
+
+//atualizada 100% igual bomba patch
