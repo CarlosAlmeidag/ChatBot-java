@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ChatBot AI</title>
+</head>
+<body>
+    <h1>ChatBot AI</h1>
+    <form method="post">
+        <input type="text" name="prompt" size="100" th:value="${prompt}" />
+        <input type="submit" value="Enviar" />
+    </form>
+    <p th:if="${response}">Resposta: <span th:text="${response}"></span></p>
+</body>
+</html>
